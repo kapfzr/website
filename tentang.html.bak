@@ -1,0 +1,19 @@
+﻿$ErrorActionPreference = 'Stop'
+$src = 'C:\Users\UseR\Downloads\website-kap-fzrasli\website-kap-fzr\assets\img\diskusi 3 orang.jpg'
+$dstDir = Join-Path (Get-Location) 'assets\img'
+$dst = Join-Path $dstDir 'diskusi 3 orang.jpg'
+
+if (-not (Test-Path -LiteralPath $src)) { throw "File tidak ditemukan: $src" }
+New-Item -ItemType Directory -Force -Path $dstDir | Out-Null
+Copy-Item -LiteralPath $src -Destination $dst -Force
+
+$tentang = 'tentang.html'
+if (Test-Path -LiteralPath $tentang) {
+  $html = Get-Content -LiteralPath $tentang -Raw -Encoding UTF8
+  $html = [regex]::Replace($html, '(<img[^>]*class="[^"]*\bphoto\b[^"]*"[^>]*src=")[^"]*(")', '${1}assets/img/diskusi%203%20orang.jpg${2}', 1)
+  Set-Content -LiteralPath $tentang -Value $html -Encoding UTF8
+}
+
+$msg = 'Updated tentang.html -> assets/img/diskusi%203%20orang.jpg'
+$msg | Set-Clipboard
+Write-Output $msg

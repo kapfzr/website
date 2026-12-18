@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Berita | Ferizna dan Rekan</title>
+  <meta name="description" content="Berita dan kabar terbaru dari Ferizna dan Rekan.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .phead h1::after,
+    .title h2::after {
+      content: none;
+      display: none;
+    }
+
+    .phead h1,
+    section h2,
+    .title h2,
+    .wrap > h2,
+    .lead2 h3 {
+      font-family: var(--sans, "Instrument Sans", system-ui, -apple-system, sans-serif);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      border-bottom: 0;
+      text-decoration: none;
+    }
+
+    .phead h1 {
+      font-size: 48px;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    .lead,
+    section p,
+    section li {
+      font-family: var(--sans, "Instrument Sans", system-ui, -apple-system, sans-serif);
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 1.55;
+    }
+
+    .phead {
+      padding-top: 30px;
+      padding-bottom: 22px;
+    }
+
+    section,
+    .band {
+      padding-top: 22px;
+      padding-bottom: 22px;
+    }
+
+    @media (max-width: 720px) {
+      .phead h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Lewati ke konten</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="tk" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="" width="38" height="38">
+        <span>Ferizna dan Rekan</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Menu">
+        <a href="index.html"><span class="id">Beranda</span><span class="en">Home</span></a>
+        <a href="tentang.html"><span class="id">Tentang</span><span class="en">About</span></a>
+        <a href="layanan.html"><span class="id">Layanan</span><span class="en">Services</span></a>
+        <a href="klien.html"><span class="id">Klien</span><span class="en">Clients</span></a>
+        <a href="berita.html" aria-current="page"><span class="id">Berita</span><span class="en">News</span></a>
+        <a href="artikel.html"><span class="id">Artikel</span><span class="en">Articles</span></a>
+        <a href="kontak.html"><span class="id">Kontak</span><span class="en">Contact</span></a>
+      </nav>
+      <div class="lang" role="group" aria-label="Bahasa / Language">
+        <button type="button" data-lang-btn="id" aria-pressed="true">ID</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="phead">
+      <div class="wrap">
+        <h1><span class="id">Berita</span><span class="en">News</span></h1>
+        <p class="lead">
+          <span class="id">Kabar terbaru dari Ferizna dan Rekan. Berita ditulis dalam bahasa Indonesia.</span>
+          <span class="en">Latest updates from Ferizna dan Rekan. News is published in Indonesian.</span>
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <ul class="news" data-news="99"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot m-foot">
+    <div class="wrap fgrid">
+      <div>
+        <a class="brand" href="index.html">
+          <img src="assets/logo.svg" alt="" width="38" height="38">
+          <span>Ferizna dan Rekan</span>
+        </a>
+        <p>Registered Public Accountants</p>
+        <p>
+          <span class="id">KAP Ferizna dan Rekan memberikan jasa asurans, perpajakan, dan konsultasi berbasis standar profesional.</span>
+          <span class="en">KAP Ferizna dan Rekan provides assurance, tax, and advisory services based on professional standards.</span>
+        </p>
+      </div>
+      <nav class="flinks" aria-label="Kebijakan Ferizna dan Rekan">
+        <p><span class="id">Kebijakan Ferizna dan Rekan</span><span class="en">Ferizna dan Rekan Policies</span></p>
+        <a href="privasi.html"><span class="id">Catatan Privasi</span><span class="en">Privacy Notice</span></a>
+        <a href="syarat.html"><span class="id">Syarat Penggunaan</span><span class="en">Terms of Use</span></a>
+        <a href="penafian.html"><span class="id">Penafian</span><span class="en">Disclaimer</span></a>
+      </nav>
+      <div>
+        <p>
+          <span class="id">Alamat: Nginden Intan Tengah No. 39, Surabaya 60118</span>
+          <span class="en">Address: Nginden Intan Tengah No. 39, Surabaya 60118</span>
+        </p>
+        <p><span class="id">Telepon</span><span class="en">Phone</span> <a href="tel:+62315939004">031-5939004</a> (hunting)</p>
+        <p><span class="id">Faksimile</span><span class="en">Fax</span> 031-5981796</p>
+        <p>Email <a href="mailto:info@kapfzr.com">info@kapfzr.com</a></p>
+      </div>
+    </div>
+    <p class="wrap copy">&copy; <span data-yr>2026</span> Ferizna dan Rekan</p>
+  </footer>
+
+  <script src="assets/konten.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>

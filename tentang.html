@@ -1,0 +1,310 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tentang Kami | Ferizna dan Rekan</title>
+  <meta name="description" content="Profil Kantor Akuntan Publik Ferizna dan Rekan di Surabaya: sejarah, visi, misi, tim profesional, dan izin resmi.">
+  <meta name="theme-color" content="#0b2545">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .phead h1::after,
+    .title h2::after {
+      content: none;
+      display: none;
+    }
+
+    .phead h1,
+    section h2,
+    .title h2,
+    .wrap > h2,
+    .lead2 h3 {
+      font-family: var(--sans, "Instrument Sans", system-ui, -apple-system, sans-serif);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+
+    .phead h1 {
+      font-size: 48px;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    section h2,
+    .title h2,
+    .wrap > h2 {
+      font-size: clamp(1.25rem, 2.1vw, 1.6rem);
+      line-height: 1.2;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    .lead2 h3 {
+      font-size: 1.05rem;
+      line-height: 1.3;
+      margin: 0 0 4px;
+    }
+
+    .lead,
+    section p,
+    section li,
+    .team-list li,
+    .years li {
+      font-family: var(--sans, "Instrument Sans", system-ui, -apple-system, sans-serif);
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 1.55;
+    }
+
+    .phead,
+    section,
+    .band {
+      padding-top: 22px;
+      padding-bottom: 22px;
+    }
+
+    .title,
+    .wrap > p {
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    .cols2,
+    .cols2.top,
+    .lead2 {
+      row-gap: 16px;
+    }
+
+    .photo {
+      margin-bottom: 12px;
+    }
+
+    .vm {
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .vm > div,
+    .years li,
+    .lead2 > div {
+      padding-top: 12px;
+      padding-bottom: 12px;
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+
+    .years {
+      gap: 8px;
+    }
+
+    .years li {
+      display: grid;
+      grid-template-columns: minmax(136px, auto) minmax(0, 1fr);
+      column-gap: 28px;
+      align-items: baseline;
+    }
+
+    .years b {
+      font-weight: 400;
+      white-space: nowrap;
+    }
+
+    .years .now-label {
+      color: var(--green, #16a34a);
+      font-weight: 400;
+      font-size: 1.24em;
+      white-space: nowrap;
+    }
+
+    .years .now-desc {
+      color: var(--ink, #0b2545);
+      min-width: 0;
+    }
+
+    .team-stack {
+      display: grid;
+      gap: 18px;
+    }
+
+    .team-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 4px;
+    }
+
+    @media (max-width: 720px) {
+      .phead h1 {
+        font-size: 36px;
+      }
+
+      .years li {
+        grid-template-columns: minmax(112px, auto) minmax(0, 1fr);
+        column-gap: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Lewati ke konten</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="tk" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="" width="38" height="38">
+        <span>Ferizna dan Rekan</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Menu">
+        <a href="index.html"><span class="id">Beranda</span><span class="en">Home</span></a>
+        <a href="tentang.html" aria-current="page"><span class="id">Tentang</span><span class="en">About</span></a>
+        <a href="layanan.html"><span class="id">Layanan</span><span class="en">Services</span></a>
+        <a href="klien.html"><span class="id">Klien</span><span class="en">Clients</span></a>
+        <a href="berita.html"><span class="id">Berita</span><span class="en">News</span></a>
+        <a href="artikel.html"><span class="id">Artikel</span><span class="en">Articles</span></a>
+        <a href="kontak.html"><span class="id">Kontak</span><span class="en">Contact</span></a>
+      </nav>
+      <div class="lang" role="group" aria-label="Bahasa / Language">
+        <button type="button" data-lang-btn="id" aria-pressed="true">ID</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="phead">
+      <div class="wrap">
+        <h1><span class="id">Tentang kami</span><span class="en">About us</span></h1>
+        <p class="lead">
+          <span class="id">Kantor Akuntan Publik di Surabaya yang didirikan pada 12 Juli 2010 sebagai professional service firm.</span>
+          <span class="en">A public accounting firm in Surabaya, established on 12 July 2010 as a professional service firm.</span>
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap cols2 top">
+        <div>
+          <p>
+            <span class="id">Ferizna dan Rekan didukung sumber daya manusia yang berpengalaman. Kami hadir menjawab kebutuhan dunia bisnis akan jasa assurance yang berkualitas.</span>
+            <span class="en">Ferizna dan Rekan is supported by experienced people. We respond to the business community’s need for high-quality assurance services.</span>
+          </p>
+          <p>
+            <span class="id">Kami berakar pada 26 tahun pengalaman sebagai partner di salah satu KAP Big Four dalam berbagai penugasan audit dan non-audit, serta pengalaman mengajar di Fakultas Ekonomi, Jurusan Akuntansi, salah satu universitas negeri di Jawa Timur.</span>
+            <span class="en">Our foundation is 26 years of partner experience at one of the Big Four firms across a wide range of audit and non-audit engagements, complemented by teaching experience in the Accounting Department of a state university’s Faculty of Economics in East Java.</span>
+          </p>
+          <ol class="years">
+            <li><b>2010</b><span><span class="id">Berdiri sebagai KAP Drs. Zulfikar Ismail di Surabaya, 12 Juli 2010</span><span class="en">Established in Surabaya as KAP Drs. Zulfikar Ismail, 12 July 2010</span></span></li>
+            <li><b>2018</b><span><span class="id">Berganti nama menjadi Ferizna, sesuai regulasi</span><span class="en">Renamed to Ferizna, in accordance with applicable regulations</span></span></li>
+            <li><b>2022</b><span><span class="id">Berganti nama menjadi Ferizna dan Rekan</span><span class="en">Renamed to Ferizna dan Rekan</span></span></li>
+            <li><b class="now-label"><span class="id">Sekarang</span><span class="en">Present</span></b><span class="now-desc"><span class="id">Dipercaya oleh lebih dari 115 klien di berbagai sektor</span><span class="en">Trusted by more than 115 clients across various sectors</span></span></li>
+          </ol>
+        </div>
+
+        <div>
+          <img class="photo" src="assets/img/diskusi-tim.jpg" alt="Tim profesional berdiskusi meninjau dokumen" data-alt-id="Tim profesional berdiskusi meninjau dokumen" data-alt-en="Professionals discussing documents together" loading="lazy">
+          <div class="vm">
+            <div>
+              <p class="k"><span class="id">Visi</span><span class="en">Vision</span></p>
+              <p class="q"><span class="id">Berkomitmen melayani klien dengan layanan berkualitas tinggi</span><span class="en">Commit to serve the client with high quality services</span></p>
+            </div>
+            <div>
+              <p class="k"><span class="id">Misi</span><span class="en">Mission</span></p>
+              <p class="q"><span class="id">Diakui sebagai firma jasa profesional terbaik</span><span class="en">Recognized as the best professional services firm</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="title">
+          <h2><span class="id">Tim profesional kami</span><span class="en">Our professional team</span></h2>
+        </div>
+        <div class="lead2">
+          <div>
+            <h3>Ferizna Zulfikar, S.E., CPA</h3>
+            <p>Managing Partner</p>
+          </div>
+          <div>
+            <h3>Pandu Wiratama, S.E., M.Ak., Ak., CA., CPA</h3>
+            <p>Partner</p>
+          </div>
+        </div>
+        <ul class="mem">
+          <li>Ifa Faradila, S.E.</li>
+          <li>Asmadi, S.E., M.Ak., BKP</li>
+          <li>Canta Nandiwardhana, S.E.</li>
+          <li>Naovy Febriayunda, S.A.</li>
+          <li>Mochammad Maulana Wardhana, S.E.</li>
+          <li>Arnezia, S.E.</li>
+          <li>Ratna Ndari Nurhakimah, S.E.</li>
+          <li>Dea Septiani, S.E.</li>
+          <li>Suciliya Agsuwaliza, S.E.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="title">
+          <h2><span class="id">Terdaftar dan berizin</span><span class="en">Licensed and registered</span></h2>
+        </div>
+        <ul class="lic">
+          <li><b><span class="id">Izin Usaha Kantor Akuntan Publik</span><span class="en">Public Accounting Firm Business License</span></b><span><span class="id">Keputusan Menteri Keuangan No. 220/KM.1/2022, 4 Maret 2022</span><span class="en">Minister of Finance Decree No. 220/KM.1/2022, 4 March 2022</span></span></li>
+          <li><b><span class="id">Izin Akuntan Publik</span><span class="en">Public Accountant License</span></b><span><span class="id">Keputusan Menteri Keuangan No. 766/KM.01/2020, 18 Desember 2020</span><span class="en">Minister of Finance Decree No. 766/KM.01/2020, 18 December 2020</span></span></li>
+          <li><b><span class="id">Izin Akuntan Publik</span><span class="en">Public Accountant License</span></b><span><span class="id">Keputusan Menteri Keuangan No. 705/KM.01/2021, 29 Juni 2021</span><span class="en">Minister of Finance Decree No. 705/KM.01/2021, 29 June 2021</span></span></li>
+          <li><b><span class="id">KAP terdaftar di Badan Pemeriksa Keuangan</span><span class="en">Registered with the Audit Board of Indonesia (BPK)</span></b><span><span class="id">Surat Tanda No. 569/STKT/VII/2025, 24 Juli 2025</span><span class="en">Registration Certificate No. 569/STKT/VII/2025, 24 July 2025</span></span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot m-foot">
+    <div class="wrap fgrid">
+      <div>
+        <a class="brand" href="index.html">
+          <img src="assets/logo.svg" alt="" width="38" height="38">
+          <span>Ferizna dan Rekan</span>
+        </a>
+        <p>Registered Public Accountants</p>
+        <p>
+          <span class="id">KAP Ferizna dan Rekan memberikan jasa asurans, perpajakan, dan konsultasi berbasis standar profesional.</span>
+          <span class="en">KAP Ferizna dan Rekan provides assurance, tax, and advisory services based on professional standards.</span>
+        </p>
+      </div>
+      <nav class="flinks" aria-label="Kebijakan Ferizna dan Rekan">
+        <p><span class="id">Kebijakan Ferizna dan Rekan</span><span class="en">Ferizna dan Rekan Policies</span></p>
+        <a href="privasi.html"><span class="id">Catatan Privasi</span><span class="en">Privacy Notice</span></a>
+        <a href="syarat.html"><span class="id">Syarat Penggunaan</span><span class="en">Terms of Use</span></a>
+        <a href="penafian.html"><span class="id">Penafian</span><span class="en">Disclaimer</span></a>
+      </nav>
+      <div>
+        <p>
+          <span class="id">Alamat: Nginden Intan Tengah No. 39, Surabaya 60118</span>
+          <span class="en">Address: Nginden Intan Tengah No. 39, Surabaya 60118</span>
+        </p>
+        <p><span class="id">Telepon</span><span class="en">Phone</span> <a href="tel:+62315939004">031-5939004</a> (hunting)</p>
+        <p><span class="id">Faksimile</span><span class="en">Fax</span> 031-5981796</p>
+        <p>Email <a href="mailto:info@kapfzr.com">info@kapfzr.com</a></p>
+      </div>
+    </div>
+    <p class="wrap copy">&copy; <span data-yr>2026</span> Ferizna dan Rekan</p>
+  </footer>
+
+  <script src="assets/konten.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
